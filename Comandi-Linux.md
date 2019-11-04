@@ -1,50 +1,92 @@
 * Welcome to the 3A-2019 wiki!
 ### comandi base:
 
-a ogni comando linux è possibile aggiungere delle opzioni
+# a ogni comando linux è possibile aggiungere delle opzioni
 
-man (manuale; spiega il funzionamento di un comando)
+## man
 
-esempio: man ls
+# (manuale; spiega il funzionamento di un comando)
 
-ls (fa il listing dei file)
+esempio: ## man ls
 
-esempio: ls -l (list completo dei file)
+## ls
 
-esempio: ls -a (list di tutti i file, anche quelli nascosti)
+# (fa il listing dei file)
 
-mkdir <nome> (crea una cartella)
+esempio: ## ls -l
 
-/home/"sottocartelle"
+# (list completo dei file)
 
-ls list -a (all)
+esempio: ## ls -a
+
+# (list di tutti i file, anche quelli nascosti)
+
+## mkdir <nome>
+
+# (crea una cartella)
+
+## /home/<sottocartella>
+
+## ls list -a
+
+# (all)
         
-ls list -l (dettagli)
+## ls list -l
 
-mkdir (crea cartella)
+# (dettagli)
 
-chmod (cambia permessi file)
+## mkdir
 
-man (manuale)
+# (crea cartella)
 
-cd (change directory)
+## chmod
 
-clear (cancella schermo)
+# (cambia permessi file)
 
-pwd (path work directory; percorso cartella lavoro)
+## man
 
-cat (leggere contenuto file)
+# (manuale)
 
-sudo (per eseguire comando come amministratore)
+## cd
 
-rm (remove/delete)
+# (change directory)
 
-exit (esce da ruolo o terminale)
+## clear
 
-cp (copia)                                                                                                                          
+# (cancella schermo)
 
-mv (move)
+## pwd
 
-echo(>) (stampa su schermo)
+# (path work directory; percorso cartella lavoro)
 
-(h)top (mostra processi in esecuzione)
+## cat
+
+# (leggere contenuto file)
+
+## sudo
+
+# (per eseguire comando come amministratore)
+
+## rm
+
+# (remove/delete)
+
+## exit
+
+# (esce da ruolo o terminale)
+
+## cp
+
+# (copia)                                                                                                                          
+
+## mv
+
+# (move)
+
+## echo(>)
+
+# (stampa su schermo)
+
+## (h)top
+
+# (mostra processi in esecuzione)
