@@ -21,7 +21,7 @@ a ogni comando linux è possibile aggiungere delle opzioni
 
 (list di tutti i file, anche quelli nascosti)
 
-## mkdir <nome>
+## mkdir "nome"
 
 (crea una cartella)
 
