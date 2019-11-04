@@ -11,7 +11,7 @@ ls (fa il listing dei file)
 
 esempio: ls -l (list completo dei file)
 
-          ls -a (list di tutti i file, anche quelli nascosti)
+esempio: ls -a (list di tutti i file, anche quelli nascosti)
 
 mkdir <nome> (crea una cartella)
 
@@ -19,7 +19,7 @@ mkdir <nome> (crea una cartella)
 
 ls list -a (all)
         
-       -l (dettagli)
+ls list -l (dettagli)
 
 mkdir (crea cartella)
 
