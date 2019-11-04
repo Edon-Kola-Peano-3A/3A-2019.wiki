@@ -7,17 +7,17 @@ a ogni comando linux è possibile aggiungere delle opzioni
 
 (manuale; spiega il funzionamento di un comando)
 
-esempio: # man ls
+# esempio: man ls
 
 # ls
 
 (fa il listing dei file)
 
-esempio: # ls -l
+# esempio: ls -l
 
 (list completo dei file)
 
-esempio: # ls -a
+# esempio: ls -a
 
 (list di tutti i file, anche quelli nascosti)
 
