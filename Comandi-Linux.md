@@ -25,7 +25,7 @@ a ogni comando linux è possibile aggiungere delle opzioni
 
 (crea una cartella)
 
-## /home/<sottocartella>
+## /home/"sottocartella"
 
 ## ls list -a
 
