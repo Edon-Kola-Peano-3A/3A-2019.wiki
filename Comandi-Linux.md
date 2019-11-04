@@ -18,7 +18,6 @@ mkdir <nome> (crea una cartella)
 /home/"sottocartelle"
 
 ls list -a (all)
-
         -l (dettagli)
 
 mkdir (crea cartella)
