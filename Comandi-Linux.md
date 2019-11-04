@@ -7,9 +7,9 @@ a ogni comando linux è possibile aggiungere delle opzioni
 
 (manuale; spiega il funzionamento di un comando)
 
-# esempio: man ls
+## esempio: man ls
 
-# ls
+### ls
 
 (fa il listing dei file)
 
