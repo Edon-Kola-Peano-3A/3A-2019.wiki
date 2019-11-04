@@ -3,90 +3,90 @@
 
 a ogni comando linux è possibile aggiungere delle opzioni
 
-## [man]
+## `man`
 
 manuale; spiega il funzionamento di un comando
 
-### esempio: [man ls]
+### esempio: `man ls`
 
-## [ls]
+## `ls`
 
 fa il listing dei file
 
-### esempio: [ls -l]
+### esempio: `ls -l`
 
 list completo dei file
 
-### esempio: [ls -a]
+### esempio: `ls -a`
 
 list di tutti i file, anche quelli nascosti
 
-## [mkdir "nome"]
+## `mkdir "nome"`
 
 crea una cartella
 
 ## /home/"sottocartella"
 
-## [ls list -a]
+## `ls list -a`
 
-(all)
+all
         
-## [ls list -l]
+## `ls list -l`
 
 dettagli
 
-## [mkdir]
+## `mkdir`
 
 crea cartella
 
-## [chmod]
+## `chmod`
 
 cambia permessi file
 
-## [man]
+## `man`
 
 manuale
 
-## [cd]
+## `cd`
 
 change directory
 
-## [clear]
+## `clear`
 
 cancella schermo
 
-## [pwd]
+## `pwd`
 
 path work directory; percorso cartella lavoro
 
-## [cat]
+## `cat`
 
 leggere contenuto file
 
-## [sudo]
+## `sudo`
 
 per eseguire comando come amministratore
 
-## [rm]
+## `rm`
 
 remove/delete
 
-## [exit]
+## `exit`
 
 esce da ruolo o terminale
 
-## [cp]
+## `cp`
 
 copia                                                                                                                         
 
-## [mv]
+## `mv`
 
 move
 
-## [echo(>)]
+## `echo(>)`
 
 stampa su schermo
 
-## [(h)top]
+## `(h)top`
 
 mostra processi in esecuzione
