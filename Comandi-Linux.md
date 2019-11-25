@@ -1,7 +1,6 @@
-* Welcome to the 3A-2019 wiki!
 # comandi base:
 
-a ogni comando linux è possibile aggiungere delle opzioni
+## a ogni comando linux è possibile aggiungere delle opzioni
 
 ## `man`
 
