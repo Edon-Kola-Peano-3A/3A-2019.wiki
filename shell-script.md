@@ -1,8 +1,8 @@
 **Shall scripting**: è un contenitore che fornisce un'interfaccia testuale al sistema operativo, ci sono 3 flussi ( std input - std output - std errore )
 
-O: Tastiera
+Output: Tastiera
 
-I: Schermo
+Input: Schermo
 
 **Interprete dei comandi**: bash/ cshell/ ksh Bash: è la più utilizzata nel mondo all'interno della shall script (file sh) ed è un file di testo
 
