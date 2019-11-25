@@ -10,4 +10,4 @@ I: Schermo
 
 **Cicli**: for nome "parole"; do; ...; done: è un comando loop che si ripete (un ciclo)
 
-Ex: <for nome in Bianchi Rossi Verdi; do; echo $nome; done>
+Ex: <for nome in Bianchi Rossi Verdi;  do;  echo $nome;  done>
