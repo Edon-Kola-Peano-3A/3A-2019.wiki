@@ -1,7 +1,9 @@
 schell script
 terminale
 interprete comandi
+
    |          |
+
 interni    esterni
 
 for nome in "parole"; do; ...; done
