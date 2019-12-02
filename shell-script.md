@@ -10,4 +10,4 @@ La **shell script** è come si programma su Linux. Si codifica sul terminale che
 
 **Cicli**: for nome in "parole"; do; ...; done: è un comando loop che si ripete (un ciclo).
 
-Ex: <for nome in Bianchi Rossi Verdi; do; echo $nome; done>
+Esempio: <for nome in Bianchi Rossi Verdi; do; echo $nome; done>
