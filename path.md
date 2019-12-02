@@ -1,4 +1,4 @@
-PATH (è una variabile)= $PATH":/home/user" (serve ad aprire la lista delle cartelle esterne)
+**PATH** (è una variabile)= $PATH":/home/user" (serve ad aprire la lista delle cartelle esterne)
 
 per vedere cosa c'è dentro la path basta scrivere sul terminale echo $PATH
 
