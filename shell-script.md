@@ -1,4 +1,4 @@
-**Shall scripting**: è un contenitore che fornisce un'interfaccia testuale al sistema operativo, ci sono 3 flussi (std input - std output - std error).
+**Shall scripting**: è un contenitore che fornisce un'interfaccia testuale al sistema operativo, ci sono 3 flussi (std input: tastiera - std output: schermo - std error: schermo).
 
 Output: Tastiera
 
