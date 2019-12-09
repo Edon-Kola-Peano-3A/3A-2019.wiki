@@ -4,7 +4,7 @@ ip = internet protocol (è l’indirizzo della macchina)
 
 **ifconfig**
 
-ping "indirizzo inet" (è il segnale che la macchina manda, per poi tornare al mittente. il tempo che impiega a tornare può indicare la distanza dei due). L’unità di misura è in ms
+ping "indirizzo inet" (è il segnale che la macchina manda, per poi tornare al mittente. il tempo che impiega a tornare può indicare la distanza dei due). l’unità di misura è in ms (millisecondi).
 
 nc = netcat
 
