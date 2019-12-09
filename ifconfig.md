@@ -9,7 +9,6 @@ nc = netcat
 client ---> server
 
 server: nc -l -p "porta"
-
 client: nc "indirizzo inet" "porta"
         nc <ip> <porta>
 
