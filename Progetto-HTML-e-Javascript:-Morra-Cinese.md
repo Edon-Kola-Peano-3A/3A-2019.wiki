@@ -1,7 +1,7 @@
 # Morra Cinese
 
 
-Questo progetto in HTML consiste nella simulazione di una partita a morra cinese contro il computer.
+Questo progetto in HTML e Javascript consiste nella simulazione di una partita a morra cinese contro il computer.
 
 
 È stata progettata prima di tutto la pagina web in HTML, che poi è stata collegata ad un file Javascript per poter rendere interattivo il sito.
