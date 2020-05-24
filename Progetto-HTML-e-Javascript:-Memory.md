@@ -7,7 +7,7 @@ Questo programma in HTML e Javascript consiste nella simulazione di una partita 
 Il codice è suddiviso in due file: il primo html, che, essendo quello sorgente, contiene la parte grafica e testuale; mentre il secondo, essendo un file javascript, contiene tutti i comandi e tutte le risposte. Dato che questo gioco è truccato, conosciamo tutte le posizioni delle varie carte.
 
 
-Quando due carte vengono cliccate, si controlla che esse siano uguali e se non lo sono vengono coperte, se sono uguali vengono sostituite con un'immagine vuota.
+Quando due carte vengono cliccate, si controlla che esse siano uguali e se non lo sono vengono coperte, se sono uguali vengono sostituite con un'immagine vuota. Purtroppo, in questo programma il sistema di conteggio del punteggio non funziona.
 
 
 ## Definizioni e Codice
